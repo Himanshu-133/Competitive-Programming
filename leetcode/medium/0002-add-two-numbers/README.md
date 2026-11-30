@@ -46,9 +46,9 @@ Output: [8,9,9,9,0,0,0,1]
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms (beats 100.00%)  
-**Memory:** 46.4 MB (beats 76.98%)  
-**Submitted:** 2026-07-14T18:26:12.663Z  
+**Runtime:** 2 ms (beats 74.29%)  
+**Memory:** 45.8 MB (beats 81.20%)  
+**Submitted:** 2026-11-30T18:10:43.605Z  
 
 ```java
 /**
