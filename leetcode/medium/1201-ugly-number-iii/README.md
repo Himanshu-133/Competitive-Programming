@@ -10,6 +10,8 @@ Given four integers `n`, `a`, `b`, and `c`, return the `nth`  **ugly number**.
 
  
 
+Original
+Java
  **Example 1:** 
 
 ```
@@ -49,8 +51,8 @@ Explanation: The ugly numbers are 2, 4, 6, 8, 10, 11, 12, 13... The 5th is 10.
 
 **Language:** Java  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 41.8 MB (beats 93.48%)  
-**Submitted:** 2026-08-03T20:01:31.012Z  
+**Memory:** 41.5 MB (beats 65.14%)  
+**Submitted:** 2026-12-01T06:33:20.980Z  
 
 ```java
 class Solution {
