@@ -66,9 +66,9 @@ int k = 1;
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1 ms  
-**Memory:** 41.9 MB  
-**Submitted:** 2026-12-22T19:23:12.595Z  
+**Runtime:** 4 ms (beats 83.81%)  
+**Memory:** 43.6 MB (beats 49.13%)  
+**Submitted:** 2026-12-22T19:23:17.984Z  
 
 ```java
 class Solution {
@@ -79,14 +79,14 @@ class Solution {
         }
         int distant=0;
         for(int f:freq){
-            if(f<0){
+            if(f>0){
                 distant++;
             }
         }
         Arrays.sort(freq);
         int ans=0;
         for(int f:freq){
-            if(distant<=f){
+            if(distant<=k){
                 break;
             }
             if(f>0){
