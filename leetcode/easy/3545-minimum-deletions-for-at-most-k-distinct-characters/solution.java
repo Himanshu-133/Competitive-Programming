@@ -6,14 +6,14 @@ class Solution {
         }
         int distant=0;
         for(int f:freq){
-            if(f<0){
+            if(f>0){
                 distant++;
             }
         }
         Arrays.sort(freq);
         int ans=0;
         for(int f:freq){
-            if(distant<=f){
+            if(distant<=k){
                 break;
             }
             if(f>0){
