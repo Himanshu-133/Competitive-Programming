@@ -17,9 +17,9 @@ class Solution {
                 a=curr;
             }
         }
-        if(l==a){
-            return -1;
-        }
+        //if(l==a){
+        //    return -1;
+        //}
         return a;
     }
 }
