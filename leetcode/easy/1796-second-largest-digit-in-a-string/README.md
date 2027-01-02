@@ -40,9 +40,9 @@ Explanation: The digits that appear in s are [1]. There is no second largest dig
 ## Solution
 
 **Language:** Java  
-**Runtime:** 4 ms (beats 18.69%)  
-**Memory:** 43.7 MB (beats 7.79%)  
-**Submitted:** 2027-01-02T15:17:28.317Z  
+**Runtime:** 5 ms (beats 11.80%)  
+**Memory:** 43.6 MB (beats 9.35%)  
+**Submitted:** 2027-01-02T15:17:50.618Z  
 
 ```java
 class Solution {
@@ -64,9 +64,9 @@ class Solution {
                 a=curr;
             }
         }
-        if(l==a){
-            return -1;
-        }
+        //if(l==a){
+        //    return -1;
+        //}
         return a;
     }
 }
